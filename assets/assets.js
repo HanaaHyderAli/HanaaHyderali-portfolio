@@ -75,27 +75,27 @@ export const workData =[
     {
         title:'E-commerce Website',
         description:'KP Agencies',
-        bgImage:'/kp.jpg',
+        bgImage:'/kp.JPG',
         link:'https://kpagencies.vercel.app/',
 
 },
     {
         title:'E-commerce Admin Panel',
         description:'KP Agencies-Admin panel',
-        bgImage:'/kpadmin.jpg',
+        bgImage:'/kpadmin.JPG',
         link:'https://kpagencies-admin.vercel.app/',
 
 },
     {
         title:'Task Manager App',
         description:'WorkHive',
-        bgImage:'/workhive.jpg',
+        bgImage:'/workhive.JPG',
         link:'https://work-hive-eta.vercel.app/login',
 },
     {
         title:'Educational Platform',
         description:'StudyNotion',
-        bgImage:'/studynotion.jpg',
+        bgImage:'/studynotion.JPG',
         link:'https://studynotion-ashen-nine.vercel.app/',
 },
 ]
