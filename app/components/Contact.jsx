@@ -46,12 +46,12 @@ const Contact = () => {
          <div className='grid md:grid-cols-2 grid-cols-1 gap-6 mt-10 mb-8'>
           <motion.input initial={{opacity:0,x:-50}} whileInView={{opacity:1,x:0}} transition={{duration:0.6,delay:1.1}}
           type='text' placeholder='Enter your name' required className='flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white' name='name'/>
-          <motion.input initial={{opacity:0,x:50}} whileInView={{opacity:1,x:0}} transition={{duration:0.6,delay:1.2}} 
+          <motion.input initial={{opacity:0,x:50}} whileInView={{opacity:1,x:0}} transition={{duration:0.6,delay:1}} 
           type='email' placeholder='Enter your email' required className='flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white' name='email'/>
          </div>
 
          <motion.textarea rows='6' placeholder='Enter your message' required 
-          initial={{opacity:0,y:100}} whileInView={{opacity:1,y:0}} transition={{duration:0.6,delay:1.3}}
+          initial={{opacity:0,y:100}} whileInView={{opacity:1,y:0}} transition={{duration:0.6,delay:1}}
          className='w-full p-4 outline-none border-[0.5px] border-gray-400 rounded-md bg-white ' name='message'></motion.textarea>
          <motion.button  whileHover={{scale:1.05}} transition={{duration:0.3}} type='submit' className='py-3 px-8 w-max flex items-center justify-between gap-2 bg-black/80 text-white rounded-full mx-auto hover:bg-black duration-500'>Submit now
          <Image src={assets.right_arrow} alt='img' className='w-6'/>
